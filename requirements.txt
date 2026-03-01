@@ -1,15 +1,19 @@
 # --- Manipulación de Datos ---
-pandas==2.2.0
-numpy==1.26.4
+pandas: 2.3.3
+numpy: 2.0.2
 
 # --- Visualización ---
-matplotlib==3.8.2
-seaborn==0.13.2
+matplotlib: 3.9.4
+seaborn: 0.13.2
 
 # --- Inteligencia Artificial y ML ---
-scikit-learn==1.4.0
+scikit-learn: 1.6.1
 scipy==1.12.0
 
 # --- Entorno de Trabajo ---
 jupyter==1.0.0
 ipykernel==6.29.0
+
+
+
+
