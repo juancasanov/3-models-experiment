@@ -49,3 +49,14 @@ Para ejecutar los modelos localmente, sigan estos pasos:
    ```bash
     pip install -r requirements.txt
    ```
+----
+## Datasets utilizados
+
+### Clasificación Multiclase
+- **Nombre:** Healthcare Dataset
+- **Fuente:** [Kaggle — Healthcare Dataset](https://www.kaggle.com/datasets/prasad22/healthcare-dataset)
+- **Archivo esperado:** `data/raw/healthcare_dataset.xlsx`
+- **Descripción:** Dataset sintético de registros hospitalarios con 36,865 registros 
+  y 15 columnas. Variable objetivo: `Test Results` (Normal, Abnormal, Inconclusive)
+- **Nota:** El dataset no está incluido en el repositorio por su tamaño. 
+  Descargarlo desde Kaggle y ubicarlo en `data/raw/` antes de ejecutar el notebook.
